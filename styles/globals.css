@@ -1,0 +1,16 @@
+/* Simple global styles */
+:root{
+  --bg:#f8fafc;
+  --fg:#0f172a;
+  --accent:#7c3aed;
+}
+html,body,#__next{height:100%;}
+body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:var(--bg);color:var(--fg)}
+.container{max-width:980px;margin:24px auto;padding:16px}
+.header{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:700}
+nav a{margin-left:12px;color:var(--accent);text-decoration:none}
+.hero{background:white;padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.06);margin-top:16px}
+.content{margin-top:18px}
+.footer{margin-top:32px;color:#6b7280;font-size:14px}
+.note{margin-top:12px;color:#374151}
